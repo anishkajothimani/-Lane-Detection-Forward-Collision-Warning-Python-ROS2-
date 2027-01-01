@@ -1,0 +1,1 @@
+Implement lane detection (sliding window), monocular depth estimation, and forward collision warning using camera + ROS2. Deploy on Jetson Nano. Log results in MCAP.
