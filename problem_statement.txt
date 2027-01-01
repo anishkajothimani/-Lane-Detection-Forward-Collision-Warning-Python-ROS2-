@@ -1,1 +1,5 @@
-Implement lane detection (sliding window), monocular depth estimation, and forward collision warning using camera + ROS2. Deploy on Jetson Nano. Log results in MCAP.
+Development of a Software-in-the-Loop Based Lane Detection and Forward Collision Warning System Using Python and ROS 2
+Implement lane detection (sliding window), monocular depth estimation, and forward collision warning using camera + ROS2. 
+A recorded driving video will act as a virtual camera, enabling Software-in-the-Loop testing without requiring physical camera or embedded hardware.  
+Log results in MCAP for performance analysis and validation.
+
